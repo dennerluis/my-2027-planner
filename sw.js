@@ -1,4 +1,4 @@
-const CACHE = "my2027-v5";
+const CACHE = "my2027-v6";
 const ASSETS = [
   "./",
   "./index.html",
