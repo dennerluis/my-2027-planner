@@ -1,0 +1,28 @@
+MY 2027 — Personal Life Planner | Versão 3
+
+Recursos:
+- Visão anual com os 12 meses de 2027 e atalhos para cada calendário mensal.
+- Metas com categoria, motivo e barra de progresso.
+- Tarefas com datas, categorias e filtros.
+- Rotina semanal com compromissos recorrentes por dia e horário.
+- Hábitos com marcações separadas por mês.
+- Finanças: receitas, despesas e poupança.
+- Vision Board e direção anual.
+- Reflexões mensais para cada um dos 12 meses.
+- Categorias personalizáveis.
+- Exportação e importação de backup JSON.
+- Visual responsivo para iPhone e desktop, com paleta vinho, rosa queimado e creme.
+- Ícones PWA atualizados para instalação no iPhone e Android.
+
+Como usar:
+1. Abra o endereço publicado em um navegador.
+2. Os dados ficam salvos localmente no navegador/dispositivo.
+
+Instalação no iPhone como PWA:
+1. Abra o endereço HTTPS no Safari.
+2. Toque em Compartilhar > Adicionar à Tela de Início.
+
+Importante:
+- Esta versão não sincroniza automaticamente entre dispositivos.
+- Exporte um backup regularmente em Mais > Backup do planner.
+- O calendário e as datas são referentes ao ano de 2027.
